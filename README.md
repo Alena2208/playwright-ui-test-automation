@@ -12,7 +12,7 @@ Das Projekt zeigt die automatisierte Prüfung der Anmeldefunktion der Testanwend
 * **Git / GitHub**
 * **GitHub Actions**
 
-## 📁 Projektstruktur
+## Projektstruktur
 
 ```text
 playwright-ai-framework/
@@ -38,7 +38,7 @@ playwright-ai-framework/
 └── README.md
 ```
 
-## 🧪 Testszenarien
+## Testszenarien
 
 ### Erfolgreiche Anmeldung
 
